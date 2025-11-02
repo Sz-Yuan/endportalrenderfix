@@ -1,0 +1,5 @@
+{
+  "text.autoconfig.endportalrenderfix.title": "末地传送门渲染修复",
+  "text.autoconfig.endportalrenderfix.option.enable": "启用修复",
+  "text.autoconfig.endportalrenderfix.option.enable.@Tooltip": "启用后将修复末地传送门六个面的渲染问题。关闭则使用原版渲染逻辑。"
+}
