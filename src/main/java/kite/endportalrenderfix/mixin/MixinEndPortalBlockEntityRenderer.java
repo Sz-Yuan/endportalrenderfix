@@ -45,7 +45,6 @@ public abstract class MixinEndPortalBlockEntityRenderer {
             float f,
             float g
     ) {
-        // 仅当配置启用时才应用修复
         if (ModConfig.getInstance().enable) {
             renderSide(entity, matrix, vertexConsumer, 0.0F, 1.0F, f, g, 1.0F, 1.0F, 1.0F, 1.0F, Direction.SOUTH);
             renderSide(entity, matrix, vertexConsumer, 0.0F, 1.0F, g, f, 0.0F, 0.0F, 0.0F, 0.0F, Direction.NORTH);
