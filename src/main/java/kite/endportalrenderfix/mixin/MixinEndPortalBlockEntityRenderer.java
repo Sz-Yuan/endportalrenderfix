@@ -47,7 +47,6 @@ public abstract class MixinEndPortalBlockEntityRenderer  {
             float f, float g
     ) {
         if (ModConfig.getInstance().enable) {
-            // 自定义替换绘制逻辑
             renderSide(sides, matrix, vertexConsumer, 0.0F, 1.0F, f, g, 1.0F, 1.0F, 1.0F, 1.0F, Direction.SOUTH);
             renderSide(sides, matrix, vertexConsumer, 0.0F, 1.0F, g, f, 0.0F, 0.0F, 0.0F, 0.0F, Direction.NORTH);
             renderSide(sides, matrix, vertexConsumer, 1.0F, 1.0F, g, f, 0.0F, 1.0F, 1.0F, 0.0F, Direction.EAST);
