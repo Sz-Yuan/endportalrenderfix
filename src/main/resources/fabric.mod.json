@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "endportalrenderfix",
+  "version": "${version}",
+  "name": "EndPortalRenderFix",
+  "description": "endportalrenderfix!",
+  "authors": [
+    "Kite_Js"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/endportalrenderfix/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "kite.endportalrenderfix.EndPortalRenderFix"
+    ],
+    "modmenu": [
+      "kite.endportalrenderfix.modmenu.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "endportalrenderfix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

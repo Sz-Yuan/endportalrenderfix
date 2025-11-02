@@ -1,0 +1,5 @@
+{
+  "text.autoconfig.endportalrenderfix.title": "End Portal Render Fix",
+  "text.autoconfig.endportalrenderfix.option.enable": "Enable Fix",
+  "text.autoconfig.endportalrenderfix.option.enable.@Tooltip": "Enables rendering of all six sides of the End Portal. When disabled, uses vanilla rendering behavior."
+}

@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "kite.endportalrenderfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinEndPortalBlockEntity"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "MixinEndPortalBlockEntityRenderer"
+  ]
+}
